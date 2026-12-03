@@ -160,7 +160,10 @@ I build and automate cloud infrastructure, design CI/CD pipelines, and explore t
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0f766e,100:0891b2&height=40&section=header" width="100%"/>
 
-## 🏆 Achievements & Focus Areas
+<h3>
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnd0bGxsZTBhMDE5aGpiY3gxZ3V6dXh5ajhhMjl5Mmc3eWFuZm90MCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/VHkcPj2kWye7EMgkrV/giphy.gif" width="38">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=FFC857&width=650&height=35&vCenter=true&lines=Achievements+%26+Focus+Areas" />
+</h3>
 
 <table align="center" width="100%">
   <tr>
