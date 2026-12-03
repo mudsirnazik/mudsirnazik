@@ -196,62 +196,126 @@ I build and automate cloud infrastructure, design CI/CD pipelines, and explore t
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0f766e,100:0891b2&height=40&section=header" width="100%"/>
 
+<!-- My Devops Roadmap -->
+
 <h3>
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNjVrcDI1YWlxMzQ1eXhiaDhiMXdsazFtYzg2MGltN3FycTM2dDRuNCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/UqprE1vTD9LQ287pc8/giphy.gif" width="38">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=00D084&width=550&height=35&vCenter=true&lines=My+DevOps+Roadmap" />
 </h3
 
 
-## 🚀 DevOps | Cloud | DevSecOps | AiOps Roadmap
+## ⚡ My DevOps Engineering Universe
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DEVOPS-ENGINEERING-22D3EE?style=for-the-badge&labelColor=0D1117"/>
+  <img src="https://img.shields.io/badge/CLOUD-NATIVE-0891B2?style=for-the-badge&labelColor=0D1117"/>
+  <img src="https://img.shields.io/badge/AI-OPS-0F766E?style=for-the-badge&labelColor=0D1117"/>
 </p>
 
 ```mermaid
-flowchart LR
-    A(["🐧 Linux & Git"])
-    B(["🐳 Docker"])
-    C(["☸️ Kubernetes"])
-    D(["🏗️ Terraform / IaC"])
-    E(["☁️ AWS & Azure"])
-    F(["⚙️ CI/CD"])
-    G(["🔐 DevSecOps"])
-    H(["🤖 AiOps & AI Automation"])
+%%{init: {'theme':'base','themeVariables': {
+'primaryColor':'#111827',
+'primaryTextColor':'#FFFFFF',
+'primaryBorderColor':'#22D3EE',
+'lineColor':'#22D3EE',
+'secondaryColor':'#0F766E',
+'tertiaryColor':'#172554',
+'background':'#0D1117',
+'fontFamily':'monospace'
+}}}%%
 
-    A e1@--> B
-    B e2@--> C
-    C e3@--> D
-    D e4@--> E
-    E e5@--> F
-    F e6@--> G
-    G e7@--> H
+flowchart TB
 
-    e1@{ step: 1 }
-    e2@{ step: 2 }
-    e3@{ step: 3 }
-    e4@{ step: 4 }
-    e5@{ step: 5 }
-    e6@{ step: 6 }
-    e7@{ step: 7 }
+    A(["🚀 MUDSIR NAZIK<br/>DEVOPS ENGINEER"])
 
-    classDef base fill:#111827,stroke:#22D3EE,color:#fff,stroke-width:2px
-    classDef final fill:#134E4A,stroke:#2DD4BF,color:#fff,stroke-width:3px
+    subgraph CORE["01 // CORE ENGINEERING"]
+        direction LR
+        L["🐧 Linux"]
+        G["🔀 Git"]
+        PY["🐍 Python"]
+    end
 
-    class A,B,C,D,E,F,G base
-    class H final
+    subgraph CONTAINER["02 // CONTAINER ECOSYSTEM"]
+        direction LR
+        D["🐳 Docker"]
+        K["☸️ Kubernetes"]
+        H["⎈ Helm"]
+    end
+
+    subgraph CLOUD["03 // CLOUD & IaC"]
+        direction LR
+        AWS["☁️ AWS"]
+        AZ["🌐 Azure"]
+        TF["🏗️ Terraform"]
+    end
+
+    subgraph PIPELINE["04 // AUTOMATION ENGINE"]
+        direction LR
+        J["⚙️ Jenkins"]
+        CD["🚀 CI/CD"]
+        AR["🔄 ArgoCD"]
+    end
+
+    subgraph SECURITY["05 // SECURITY & MONITORING"]
+        direction LR
+        TR["🛡️ Trivy"]
+        DS["🔐 DevSecOps"]
+        PG["📊 Prometheus & Grafana"]
+    end
+
+    subgraph FUTURE["06 // INTELLIGENT OPERATIONS"]
+        direction LR
+        AI["🤖 AiOps"]
+        ML["🧠 AI Automation"]
+        AUTO["⚡ Smart Infrastructure"]
+    end
+
+    A --> CORE
+    L --> D
+    G --> D
+    PY --> TF
+    D --> K
+    K --> H
+    H --> CLOUD
+    AWS --> PIPELINE
+    AZ --> PIPELINE
+    TF --> PIPELINE
+    J --> CD
+    CD --> AR
+    AR --> SECURITY
+    TR --> DS
+    DS --> PG
+    PG --> FUTURE
+    AI --> ML
+    ML --> AUTO
+
+    classDef hero fill:#0F766E,stroke:#22D3EE,color:#FFFFFF,stroke-width:3px
+    classDef core fill:#111827,stroke:#22D3EE,color:#FFFFFF,stroke-width:2px
+    classDef container fill:#172554,stroke:#38BDF8,color:#FFFFFF,stroke-width:2px
+    classDef cloud fill:#312E81,stroke:#818CF8,color:#FFFFFF,stroke-width:2px
+    classDef pipeline fill:#134E4A,stroke:#2DD4BF,color:#FFFFFF,stroke-width:2px
+    classDef security fill:#3F1D2E,stroke:#FB7185,color:#FFFFFF,stroke-width:2px
+    classDef future fill:#164E63,stroke:#67E8F9,color:#FFFFFF,stroke-width:2px
+
+    class A hero
+    class L,G,PY core
+    class D,K,H container
+    class AWS,AZ,TF cloud
+    class J,CD,AR pipeline
+    class TR,DS,PG security
+    class AI,ML,AUTO future
 
     linkStyle default stroke:#22D3EE,stroke-width:2px
 ```
 
 <p align="center">
-  <b>Building | Automating | Securing | Scaling</b>
+  <b>BUILD ⚡ AUTOMATE ⚡ SECURE ⚡ SCALE</b>
 </p>
+
+<p align="center">
+  <i>Engineering the Future with Cloud, DevOps & AI</i>
+</p>
+
 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0f766e,100:0891b2&height=40&section=header" width="100%"/>
