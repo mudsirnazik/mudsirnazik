@@ -303,7 +303,10 @@ I enjoy turning manual infrastructure and deployment tasks into **repeatable, au
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0f766e,100:0891b2&height=40&section=header" width="100%"/>
 
-## 📈 3D Contribution Graph
+<h3>
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmI0ZXl5eHJmYWdxZGxlMmd1aTFlMzJpcWJtcGR5NWJlenQxM2sybSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/QpyF0jsO26GWKTWctv/giphy.gif" width="40">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=FF69B4&width=600&height=35&vCenter=true&lines=3D+Contribution+Graph" />
+</h3>
 
 <!-- Requires GitHub Action setup for github-profile-3d-contrib -->
 
