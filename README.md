@@ -136,7 +136,10 @@ I build and automate cloud infrastructure, design CI/CD pipelines, and explore t
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0f766e,100:0891b2&height=40&section=footer" width="100%"/>
 
-## 🛠️ Tech Stack
+<h3>
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGdwM2FpemczM2Nsemlkd2p0cjlucjlub3F2bTk1anVuamRuend2byZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/uhQuegHFqkVYuFMXMQ/giphy.gif" width="38">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=00D084&width=500&height=35&vCenter=true&lines=Tech+Stack" />
+</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,c,cpp,java,php,powershell,dotnet,aws,azure,docker,kubernetes,nginx,mysql,mongodb,git,github,linux,figma&perline=9" />
