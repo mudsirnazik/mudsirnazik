@@ -268,7 +268,10 @@ I build and automate cloud infrastructure, design CI/CD pipelines, and explore t
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0f766e,100:0891b2&height=40&section=header" width="100%"/>
 
-## ☁️ DevOps & Cloud Focus
+<h3>
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2szOW53MTlib2l5ODEzZWR6aXI0b2QwMXhkeGM4MDk3bmNiNDd4dyZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/xrfLGTkDP70dHAdWPU/giphy.gif" width="40">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=FF6B6B&width=550&height=35&vCenter=true&lines=DevOps+%26+Cloud+Focus" />
+</h3>
 
 I enjoy turning manual infrastructure and deployment tasks into **repeatable, automated, and scalable workflows**.
 
