@@ -202,13 +202,21 @@ I build and automate cloud infrastructure, design CI/CD pipelines, and explore t
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNjVrcDI1YWlxMzQ1eXhiaDhiMXdsazFtYzg2MGltN3FycTM2dDRuNCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/UqprE1vTD9LQ287pc8/giphy.gif" width="38">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=00D084&width=550&height=35&vCenter=true&lines=My+DevOps+Roadmap" />
 </h3
-
+  
 <h2 align="center">🌈 My Colorful DevOps Engineering Roadmap</h2>
 
 <p align="center">
-  <img src="./assets/devops-roadmap.svg"
-       width="100%"
-       alt="Colorful Animated DevOps Engineering Roadmap"/>
+  <img
+    src="./assets/devops-roadmap.svg"
+    alt="Colorful Animated DevOps Engineering Roadmap"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <b>BUILD • AUTOMATE • SECURE • MONITOR • SCALE</b>
+</p>
+
 </p>
 <text x="600" y="985" text-anchor="middle" fill="#67E8F9" font-size="13" letter-spacing="3">BUILD • AUTOMATE • SECURE • MONITOR • SCALE</text>
 </svg>
