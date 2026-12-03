@@ -252,7 +252,10 @@ I build and automate cloud infrastructure, design CI/CD pipelines, and explore t
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0f766e,100:0891b2&height=40&section=header" width="100%"/>
 
-## 🏗️ What I'm Currently Working On
+<h3>
+  <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3emNjbGVpdDZlMHkzMXM3YWtiNjYwcGtzeGVzYmo0aHdvYWU3NGduNCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/sPAvCTp1A3LPEQoesl/giphy.gif" width="40">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=00C9A7&width=650&height=35&vCenter=true&lines=What+I'm+Currently+Working+On" />
+</h3>
 
 - ☁️ Building **DevOps, Cloud & Automation projects**
 - 🐳 Working with **Docker and containerized environments**
