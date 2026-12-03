@@ -271,7 +271,7 @@ I enjoy turning manual infrastructure and deployment tasks into **repeatable, au
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0f766e,100:0891b2&height=40&section=header" width="100%"/>
 
-## 📊 GitHub Stats
+## <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YXNhZDJ2aGY2cnV2ZzNuOGxoaXhqZXJrNWtpd3ZwYWN2ODY2OWRhZyZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/RgutegYIHk2Nhxj4m5/giphy.gif"width="32"> GitHub Stats
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=mudsirnazik&show_icons=true&theme=react&hide_border=true&bg_color=0d1117&title_color=22D3EE&icon_color=0891B2&text_color=c9d1d9&include_all_commits=true&count_private=true" />
