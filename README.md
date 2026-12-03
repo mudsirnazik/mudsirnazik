@@ -201,25 +201,58 @@ I build and automate cloud infrastructure, design CI/CD pipelines, and explore t
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=00D084&width=550&height=35&vCenter=true&lines=My+DevOps+Roadmap" />
 </h3
 
-```mermaid
-graph LR
-    A[🐧 Linux & Git] --> B[🐳 Docker]
-    B --> C[☸️ Kubernetes]
-    C --> D[🏗️ Terraform / IaC]
-    D --> E[☁️ AWS & Azure]
-    E --> F[⚙️ CI/CD Pipelines]
-    F --> G[🔐 DevSecOps]
-    G --> H[🤖 AiOps & AI-driven Automation]
 
-    style A fill:#0d1117,stroke:#22D3EE,color:#ffffff
-    style B fill:#0d1117,stroke:#22D3EE,color:#ffffff
-    style C fill:#0d1117,stroke:#22D3EE,color:#ffffff
-    style D fill:#0d1117,stroke:#22D3EE,color:#ffffff
-    style E fill:#0d1117,stroke:#22D3EE,color:#ffffff
-    style F fill:#0d1117,stroke:#22D3EE,color:#ffffff
-    style G fill:#0d1117,stroke:#22D3EE,color:#ffffff
-    style H fill:#0f766e,stroke:#22D3EE,color:#ffffff
+## 🚀 DevOps | Cloud | DevSecOps | AiOps Roadmap
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+</p>
+
+```mermaid
+flowchart LR
+    A(["🐧 Linux & Git"])
+    B(["🐳 Docker"])
+    C(["☸️ Kubernetes"])
+    D(["🏗️ Terraform / IaC"])
+    E(["☁️ AWS & Azure"])
+    F(["⚙️ CI/CD"])
+    G(["🔐 DevSecOps"])
+    H(["🤖 AiOps & AI Automation"])
+
+    A e1@--> B
+    B e2@--> C
+    C e3@--> D
+    D e4@--> E
+    E e5@--> F
+    F e6@--> G
+    G e7@--> H
+
+    e1@{ step: 1 }
+    e2@{ step: 2 }
+    e3@{ step: 3 }
+    e4@{ step: 4 }
+    e5@{ step: 5 }
+    e6@{ step: 6 }
+    e7@{ step: 7 }
+
+    classDef base fill:#111827,stroke:#22D3EE,color:#fff,stroke-width:2px
+    classDef final fill:#134E4A,stroke:#2DD4BF,color:#fff,stroke-width:3px
+
+    class A,B,C,D,E,F,G base
+    class H final
+
+    linkStyle default stroke:#22D3EE,stroke-width:2px
 ```
+
+<p align="center">
+  <b>Building | Automating | Securing | Scaling</b>
+</p>
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0f766e,100:0891b2&height=40&section=header" width="100%"/>
 
