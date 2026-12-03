@@ -217,27 +217,32 @@ graph LR
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0f766e,100:0891b2&height=40&section=header" width="100%"/>
 
-## 📌 Pinned Projects
+<h3>
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHJwcWpqd292bHRpdzA0amJyOHp1ZG4yOGpzcXhsczNpYmJvY3ZsayZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/FaHfSmTySvyPNsA4QB/giphy.gif" width="38">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=FF9F43&width=500&height=35&vCenter=true&lines=Pinned+Projects" />
+</h3>
 
 <!-- Replace the repository placeholders below with Mudsir's actual GitHub repository names. -->
 
+
 <p align="center">
   <a href="https://github.com/mudsirnazik/REPO_NAME_1">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=mudsirnazik&repo=REPO_NAME_1&theme=react&hide_border=true&bg_color=0d1117&title_color=22D3EE&icon_color=0891B2" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mudsirnazik&repo=REPO_NAME_1&theme=react&hide_border=true&bg_color=0d1117&title_color=22D3EE&icon_color=0891B2" />
   </a>
   <a href="https://github.com/mudsirnazik/REPO_NAME_2">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=mudsirnazik&repo=REPO_NAME_2&theme=react&hide_border=true&bg_color=0d1117&title_color=22D3EE&icon_color=0891B2" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mudsirnazik&repo=REPO_NAME_2&theme=react&hide_border=true&bg_color=0d1117&title_color=22D3EE&icon_color=0891B2" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/mudsirnazik/REPO_NAME_3">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=mudsirnazik&repo=REPO_NAME_3&theme=react&hide_border=true&bg_color=0d1117&title_color=22D3EE&icon_color=0891B2" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mudsirnazik&repo=REPO_NAME_3&theme=react&hide_border=true&bg_color=0d1117&title_color=22D3EE&icon_color=0891B2" />
   </a>
   <a href="https://github.com/mudsirnazik/REPO_NAME_4">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=mudsirnazik&repo=REPO_NAME_4&theme=react&hide_border=true&bg_color=0d1117&title_color=22D3EE&icon_color=0891B2" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mudsirnazik&repo=REPO_NAME_4&theme=react&hide_border=true&bg_color=0d1117&title_color=22D3EE&icon_color=0891B2" />
   </a>
 </p>
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0f766e,100:0891b2&height=40&section=header" width="100%"/>
 
