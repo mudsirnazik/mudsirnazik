@@ -203,8 +203,6 @@ I build and automate cloud infrastructure, design CI/CD pipelines, and explore t
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=00D084&width=550&height=35&vCenter=true&lines=My+DevOps+Roadmap" />
 </h3
   
-<h2 align="center">🌈 My Colorful DevOps Engineering Roadmap</h2>
-
 <p align="center">
   <img
     src="./assets/devops-roadmap.svg"
