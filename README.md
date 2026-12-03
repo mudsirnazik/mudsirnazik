@@ -73,7 +73,10 @@
   <img src="https://raw.githubusercontent.com/mudsirnazik/mudsirnazik/main/assets/animated-about.gif" width="100%" alt="Animated About Me" />
 </p>
   
-### 👋 Hi, I'm **Mudsir Nazik**
+<h3>
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXF5bW5qcnFndnJpNG81amk4azlrZ3FpaGpmYXZwcnNrNWZ3b2I5YSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/w1OBpBd7kJqHrJnJ13/giphy.gif" width="38">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=36BCF7&width=500&height=35&vCenter=true&lines=Hi%2C+I'm+Mudsir+Nazik" />
+</h3>
 **DevOps | Cloud | AiOps | DevSecOps | Automation Engineer**
 
 I build and automate cloud infrastructure, design CI/CD pipelines, and explore the intersection of **AiOps**, **DevOps**, **DevSecOps**, and **Artificial Intelligence** to make deployments smarter, faster, and more secure.
@@ -101,7 +104,10 @@ I build and automate cloud infrastructure, design CI/CD pipelines, and explore t
 | 🤖 | Exploring **AiOps** — AI-driven DevOps automation |
 | 🤝 | Open to Cloud, DevOps & Open-Source collaborations |
 
-**📊 Skill Confidence**
+<h3>
+  <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dnh5ZjFmb24xaDdqeW01bjl1cWdneHpuMXFicnFtcmI1dHpvNGdidCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/THavmqF3XHrdMkY6S5/giphy.gif" width="42">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=F472B6&width=550&height=35&vCenter=true&lines=Skill+Confidence" />
+</h3>
 
 <p align="left">
   <img src="https://img.shields.io/badge/Docker-80%25-0891B2?style=for-the-badge&logo=docker&logoColor=white&labelColor=0d1117" />
@@ -119,7 +125,10 @@ I build and automate cloud infrastructure, design CI/CD pipelines, and explore t
   <img src="https://img.shields.io/badge/Python-65%25-0891B2?style=for-the-badge&logo=python&logoColor=white&labelColor=0d1117" />
 </p>
 
-**💡 Passionate about:**
+<h3>
+  <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Ym15YnluM2F5dzc1Zjl3ZXczbGdmYW1heGV5ZGFwbXRqZW9tc2g3ayZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/14h9BZuPgHIMbugxRc/giphy.gif" width="40">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=38BDF8&width=500&height=35&vCenter=true&lines=Passionate+About" />
+</h3>
 
 <p align="left">
   <img src="https://img.shields.io/badge/☁️_Cloud_Computing-0F172A?style=flat-square&labelColor=0F172A&color=0F172A" />
@@ -213,14 +222,6 @@ I build and automate cloud infrastructure, design CI/CD pipelines, and explore t
     width="100%"
   />
 </p>
-
-<p align="center">
-  <b>BUILD • AUTOMATE • SECURE • MONITOR • SCALE</b>
-</p>
-
-</p>
-<text x="600" y="985" text-anchor="middle" fill="#67E8F9" font-size="13" letter-spacing="3">BUILD • AUTOMATE • SECURE • MONITOR • SCALE</text>
-</svg>
 
 <!-- Pinned Projects -->
 
