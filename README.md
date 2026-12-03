@@ -356,7 +356,10 @@ If you're building cloud infrastructure, automating deployments, or working on D
 
 <div align="center">
 
-## 📡 Live Feed
+<h3>
+  <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ZjcwZm5zZGNtcXkxdWU0Nzhuc280N3hhcnVqMHp3MmQ1ejE4b3VjcyZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/WpxeID8QySkJ7XgFbU/giphy.gif" width="40">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=C084FC&width=500&height=35&vCenter=true&lines=Live+Feed" />
+</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mudsirnazik&label=Live+Profile+Views&color=0891B2&style=for-the-badge&labelColor=0d1117" />
